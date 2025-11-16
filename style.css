@@ -1,0 +1,47 @@
+.canvas{
+    text-align: center;
+    padding-top: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ h1{
+    font-size:30px;
+    margin-bottom: 20px;
+}
+.button{
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    display: inline-block;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 50px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.4);
+}
+#grey{
+    background-color: grey;
+}
+#blue{
+    background-color: blue;
+}
+#pink{
+    background-color: rgb(209, 75, 126);
+}
+#yellow{
+    background-color: yellow;
+}
+
+#red{
+    background-color: red;
+}
+#purple{
+    background-color: purple;
+}
+#darkgreen{
+    background-color: darkgreen;
+}
+.click{
+    display: block;
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
